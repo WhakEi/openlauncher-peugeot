@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Lets apps on API 30+ see the stock AutoCan service and each other. -->
+    <queries>
+        <package android:name="com.hcn.autocan" />
+        <package android:name="com.openlauncher.app" />
+        <package android:name="com.openlauncher.climate" />
+    </queries>
+
+    <application>
+        <!-- Read-only newest climate state, shared between the two apps. -->
+        <provider
+                android:name="com.openlauncher.climate.core.ClimateStateProvider"
+                android:authorities="${applicationId}.climatestate"
+                android:exported="true" />
+    </application>
+</manifest>

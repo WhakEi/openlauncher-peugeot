@@ -15,3 +15,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "OpenLauncher"
 include(":app")
+include(":climate-core")
+include(":climate")

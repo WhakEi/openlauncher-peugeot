@@ -57,6 +57,10 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        // Listen to the car's climate from start-up: the launcher is always running,
+        // so it never misses a change made with the car's buttons and can hand the
+        // newest state to the Climate app the moment it opens.
+        com.openlauncher.climate.core.ClimateController.acquire(this)
         hideSystemBars()
 
         setContent {

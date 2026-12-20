@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Added for OpenLauncher Climate (derived from AOSP packages/apps/Car/Hvac).
+  Licensed under the Apache License, Version 2.0.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+        android:width="108dp" android:height="108dp"
+        android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#8FF5F5F5"
+          android:pathData="M36,34 A5,5 0 0,1 46,34 L46,60.6 A9,9 0 1,1 36,60.6 Z"/>
+    <path android:fillColor="#8FF5F5F5"
+          android:pathData="M62,34 A5,5 0 0,1 72,34 L72,60.6 A9,9 0 1,1 62,60.6 Z"/>
+    <path android:strokeColor="#8FF5F5F5" android:strokeWidth="2.5" android:strokeLineCap="round"
+          android:pathData="M54,30 L54,76"/>
+</vector>

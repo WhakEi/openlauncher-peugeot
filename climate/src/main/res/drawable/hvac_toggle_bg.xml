@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Added for OpenLauncher Climate (derived from AOSP packages/apps/Car/Hvac).
+  Licensed under the Apache License, Version 2.0.
+-->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+        android:color="@color/hvac_ripple_color">
+    <item android:drawable="@drawable/hvac_toggle_state"/>
+</ripple>

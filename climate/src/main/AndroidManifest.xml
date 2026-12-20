@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  OpenLauncher Climate, derived from AOSP packages/apps/Car/Hvac (Apache 2.0).
+  Needs no special permissions: the car is reached through the stock AutoCan
+  app's exported climate service (see :climate-core).
+-->
+<!--
+  Runs as the system user (same as the stock AutoCan app) so it can send every
+  climate command to the CAN box. Requires the platform signature; see build.gradle.kts.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          android:sharedUserId="android.uid.system">
+    <application
+            android:icon="@drawable/ic_launcher_climate"
+            android:label="@string/hvac_label"
+            android:roundIcon="@drawable/ic_launcher_climate"
+            android:supportsRtl="true"
+            android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen">
+        <activity
+                android:name=".ClimateActivity"
+                android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
+                android:exported="true"
+                android:launchMode="singleTask"
+                android:screenOrientation="landscape">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

@@ -1,0 +1,27 @@
+OpenLauncher Climate
+====================
+
+This module is derived from the Android Open Source Project's Car HVAC app:
+  platform/packages/apps/Car/Hvac
+  (GitHub mirror: aosp-mirror-neo/platform_packages_apps_Car_Hvac,
+   commit 38d10b4b64aa9f2af8995a399c1b7b29e4fd53b3, 2025-02-25)
+
+Copyright (C) 2016 The Android Open Source Project
+Licensed under the Apache License, Version 2.0
+  http://www.apache.org/licenses/LICENSE-2.0
+
+Changes for OpenLauncher (summary):
+ - The Android Automotive CarHvacManager backend was replaced by the stock AutoCan
+   climate service of Hiworld/HCN head units (via :climate-core).
+ - The system-overlay host (HvacUiService) and its collapse/expand state machine
+   (HvacPanelController) were replaced by a normal full-screen Activity
+   (ClimateActivity, ClimatePanelController) that keeps the panel always open.
+ - Temperature bars stay expanded, show the car's own value and step it per tap,
+   with half-bar touch targets; fan bar supports the car's level count; airflow
+   buttons mirror the car's vents; DUAL toggle and active-state styling added.
+ - Added full PSA climate control (three vents, A/C MAX, AUTO intensity) via direct
+   CAN-box frames when the app runs as the system user (platform-signed); falls back
+   to AutoCan's remote buttons and stock climate page otherwise.
+ - Vent buttons (windshield / face / feet), A/C MAX and AUTO-intensity controls added
+   to the panel; FanDirectionButtons replaced.
+ - Modified files carry a notice in their header.

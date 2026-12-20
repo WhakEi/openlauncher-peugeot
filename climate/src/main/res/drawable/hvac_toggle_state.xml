@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Added for OpenLauncher Climate (derived from AOSP packages/apps/Car/Hvac).
+  Licensed under the Apache License, Version 2.0.
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_activated="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/hvac_toggle_on_bg"/>
+            <stroke android:width="3dp" android:color="@color/hvac_fanspeed_segment_color"/>
+            <corners android:radius="@dimen/hvac_panel_button_radius"/>
+        </shape>
+    </item>
+    <item android:drawable="@drawable/hvac_panel_button_bg"/>
+</selector>

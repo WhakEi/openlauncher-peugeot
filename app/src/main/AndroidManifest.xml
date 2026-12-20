@@ -35,6 +35,8 @@
             <action android:name="android.intent.action.MAIN" />
             <category android:name="android.intent.category.LAUNCHER" />
         </intent>
+        <!-- Stock AutoCan climate service (bound by ClimateController) -->
+        <package android:name="com.hcn.autocan" />
     </queries>
 
     <application
